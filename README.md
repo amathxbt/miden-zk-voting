@@ -1,4 +1,4 @@
-#  MidenVote — ZK Private Voting on Miden VM 
+#  MidenVote  ZK Private Voting on Miden VM 
 
 > **Anonymous. Verifiable. On-Chain.**
 
