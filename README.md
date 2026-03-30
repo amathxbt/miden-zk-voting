@@ -1,4 +1,4 @@
-# 🗳️ MidenVote — ZK Private Voting on Miden Blockchain
+#  MidenVote — ZK Private Voting on Miden Blockchain
 
 > **Anonymous. Verifiable. On-Chain.**
 
@@ -12,19 +12,19 @@ MidenVote is a production-quality decentralized voting dApp built on the [Miden 
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🔐 **STARK Zero-Knowledge Proofs** — Every vote generates a real STARK proof via Miden VM (Winterfell backend). Post-quantum secure, no trusted setup.
-- 🚫 **Double-Vote Prevention** — Nullifiers (`H(secretKey || voterIndex)`) are committed on-chain, making replay attacks cryptographically impossible.
-- 🎭 **Anonymous by Default** — Only the commitment hash `H(choice || salt)` appears on-chain. Vote choice stays private forever.
+-  **STARK Zero-Knowledge Proofs** — Every vote generates a real STARK proof via Miden VM (Winterfell backend). Post-quantum secure, no trusted setup.
+-  **Double-Vote Prevention** — Nullifiers (`H(secretKey || voterIndex)`) are committed on-chain, making replay attacks cryptographically impossible.
+-  **Anonymous by Default** — Only the commitment hash `H(choice || salt)` appears on-chain. Vote choice stays private forever.
 - ⛓️ **Fully On-Chain** — Votes are submitted as P2ID notes to Miden poll contract accounts.
-- 👛 **Miden Wallet Connect** — Supports Miden Wallet (Chrome), Miden Web Wallet, and Para MPC (no seed phrase).
-- ✅ **Publicly Verifiable** — Anyone can verify any proof in milliseconds.
-- 📊 **Live Results** — Real-time vote tallying with ZK-verified counts.
+-  **Miden Wallet Connect** — Supports Miden Wallet (Chrome), Miden Web Wallet, and Para MPC (no seed phrase).
+-  **Publicly Verifiable** — Anyone can verify any proof in milliseconds.
+-  **Live Results** — Real-time vote tallying with ZK-verified counts.
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌──────────────────────────────────────────────────────────────┐
@@ -66,7 +66,7 @@ MidenVote is a production-quality decentralized voting dApp built on the [Miden 
 
 ---
 
-## 🔐 ZK Primitives Integration
+##  ZK Primitives Integration
 
 This dApp integrates primitives from [miden-zk-primitives](https://github.com/amathxbt/miden-zk-primitives).
 
@@ -117,7 +117,7 @@ const note = await client.submitVoteNote(
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -151,7 +151,7 @@ npm run preview
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -187,7 +187,7 @@ src/
 
 ---
 
-## 🔌 Connecting to Real Miden Testnet
+##  Connecting to  Miden Testnet
 
 To connect to the actual Miden Testnet instead of the simulation:
 
@@ -239,7 +239,7 @@ const bundle = prove_commit_open(optionIndex, salt)
 
 ---
 
-## 📖 How Voting Works (Step by Step)
+##  How Voting Works (Step by Step)
 
 1. **User selects a vote option** in the UI
 2. **Commitment generated**: `H(optionIndex || salt)` using RPO hash (Miden's native `hperm`)
@@ -254,7 +254,7 @@ const bundle = prove_commit_open(optionIndex, salt)
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 # Type checking
@@ -266,7 +266,7 @@ npm run lint
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions welcome! See [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -283,7 +283,7 @@ MIT — see [LICENSE](LICENSE)
 
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - [miden-zk-primitives](https://github.com/amathxbt/miden-zk-primitives) — ZK primitive library this dApp is built on
 - [Miden VM](https://github.com/0xMiden/miden-vm) — STARK-based virtual machine
@@ -294,7 +294,7 @@ MIT — see [LICENSE](LICENSE)
 ---
 
 <div align="center">
-  <p>Built with ❤️ on <strong>Miden VM</strong> · STARK Proofs · No Trusted Setup</p>
+  <p>Built with  on <strong>Miden VM</strong> · STARK Proofs · No Trusted Setup</p>
   <p>
     <a href="https://miden.xyz">miden.xyz</a> ·
     <a href="https://github.com/amathxbt/miden-zk-primitives">miden-zk-primitives</a> ·
